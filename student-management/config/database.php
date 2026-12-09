@@ -1,6 +1,6 @@
 <?php
 // Database configuration
-$host = "https://studentmanagement-xi-kohl.vercel.app/ ";
+$host = "https://vercel.com/faizan-ahmad1/student_management/GgZYMXoEwLLdTZ9rybczwcxZTa8E";
 $username = "root";
 $password = "";
 $database = "student_management";
