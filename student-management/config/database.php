@@ -1,6 +1,6 @@
 <?php
 // Database configuration
-$host = "localhost";
+$host = "https://studentmanagement-xi-kohl.vercel.app/";
 $username = "root";
 $password = "";
 $database = "student_management";
